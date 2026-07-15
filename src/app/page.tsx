@@ -576,13 +576,13 @@ function Footer() {
           </Button>
           <Button asChild>
             <a
-              href="https://wa.me/5547991429563"
+              href="https://wa.me/5547991721644"
               target="_blank"
               rel="noreferrer"
               aria-label="Chamar Emy Nails pelo contato"
             >
               <Phone />
-              +55 47 99142-9563
+              +55 47 99172-1644
             </a>
           </Button>
         </div>
