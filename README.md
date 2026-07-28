@@ -39,3 +39,7 @@ npm run dev
 ```
 
 Site: `http://localhost:3000`
+
+---
+
+Feito com I.A
