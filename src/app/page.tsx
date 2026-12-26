@@ -569,7 +569,7 @@ function Footer() {
         </div>
         <div className="flex flex-col gap-3 sm:flex-row md:justify-end">
           <Button asChild variant="outline">
-            <a href="https://www.instagram.com/nailsbyemy.bnu" target="_blank" rel="noreferrer">
+            <a href="https://www.instagram.com/emynails.bnu" target="_blank" rel="noreferrer">
               <Instagram />
               Instagram
             </a>
